@@ -1,0 +1,57 @@
+# Superdesk skills for Claude
+
+4 free skills that make Claude look at live market data before it answers a crypto question. For people who are new to trading.
+
+No key, no sign-up, nothing to install but the skills. [Русская версия](README.ru.md)
+
+| Skill | You ask | You get |
+|---|---|---|
+| `superdesk-coin-check` | "A video says PUMP will 10x. Should I buy?" | A one-line answer with the reason, the next token unlock, the trust score, what would change the view |
+| `superdesk-market-check` | "Is now a good time to buy crypto?" | The state of the market today, Bitcoin and Ether against their trend |
+| `superdesk-trade-size` | "I have $1000, how much HBAR?" | The amount, the stop and the loss in dollars, worked out by a script |
+| `superdesk-my-coins` | "I hold ENA, PENDLE and HBAR. Anything new?" | One table, the coin that needs a look on top |
+
+## What it looks like
+
+> **You:** I saw a TikTok saying PUMP is going to 10x. I have $500 saved. Should I buy it today?
+>
+> **Claude, without the skill:** "I haven't checked today's price or news."
+>
+> **Claude, with the skill:** "Don't buy today: wait until after January 12, when $27.9M of locked coins open for sale. 10x means about $0.035 per coin, almost 4 times the highest price on record."
+
+Both answers are from our test on December 27, 2026, shortened.
+
+## Install
+
+Claude Code:
+
+```
+/plugin marketplace add superdesk-one/superdesk-skills
+/plugin install superdesk-skills@superdesk
+```
+
+Or copy the folders:
+
+```bash
+git clone https://github.com/superdesk-one/superdesk-skills.git
+mkdir -p ~/.claude/skills && cp -r superdesk-skills/skills/* ~/.claude/skills/
+```
+
+The script needs Python 3.8 or newer. Without Python Claude opens the same pages with its web tool.
+
+## Where the numbers come from
+
+The open pages of [superdesk.one](https://superdesk.one/). The request carries the coin's ticker and the name of this pack. Your question, your balance and your list of coins stay in your chat. The spikes feed is delayed on the open pages.
+
+## What it does not do
+
+It does not trade, does not touch a wallet or an exchange account and does not predict a price. A high trust score is not a forecast. "No unlock schedule" means unknown, not none. Research, not investment advice.
+
+## Check it
+
+```bash
+python3 -m unittest discover tests          # offline
+LIVE=1 python3 -m unittest discover tests   # also reads the site
+```
+
+MIT license.
