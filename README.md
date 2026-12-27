@@ -13,6 +13,8 @@ No API key and no Superdesk account. You need Claude Code. [Русская ве�
 
 ## What it looks like
 
+[Watch the 41-second film](https://x.com/superdesk_one/status/2137280452230787073)
+
 > **You:** I saw a TikTok saying PUMP is going to 10x. I have $500 saved. Should I buy it today?
 >
 > **Claude, without the skill:** "I haven't checked today's price or news."
@@ -35,6 +37,12 @@ Or copy the folders:
 ```bash
 git clone https://github.com/superdesk-one/superdesk-skills.git
 mkdir -p ~/.claude/skills && cp -r superdesk-skills/skills/* ~/.claude/skills/
+```
+
+Codex, Cursor and other agents that read `SKILL.md`:
+
+```bash
+npx skills add superdesk-one/superdesk-skills
 ```
 
 The script needs Python 3.8 or newer. Without Python Claude opens the same pages with its web tool.

@@ -18,6 +18,8 @@
 /plugin install superdesk-skills@superdesk
 ```
 
+Codex, Cursor и другие агенты: `npx skills add superdesk-one/superdesk-skills`.
+
 Скрипту нужен Python 3.8 или новее. Без него Claude откроет те же страницы сам.
 
 ## Откуда числа
