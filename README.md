@@ -2,7 +2,7 @@
 
 4 free skills that make Claude look at live market data before it answers a crypto question. For people who are new to trading.
 
-No key, no sign-up, nothing to install but the skills. [Русская версия](README.ru.md)
+No API key and no Superdesk account. You need Claude Code. [Русская версия](README.ru.md)
 
 | Skill | You ask | You get |
 |---|---|---|
