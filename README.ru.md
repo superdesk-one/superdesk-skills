@@ -1,6 +1,7 @@
 # Навыки Superdesk для Claude
 
 [![TradingAIHub](https://tradingaihub.com/badge/superdesk-skills.svg)](https://tradingaihub.com/tools/superdesk-skills/)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 
 4 бесплатных навыка. С ними Claude сначала смотрит живые данные рынка, а потом отвечает на вопрос о крипте. Для новичков.
 
