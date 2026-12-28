@@ -1,5 +1,7 @@
 # Superdesk skills for Claude
 
+[![TradingAIHub](https://tradingaihub.com/badge/superdesk-skills.svg)](https://tradingaihub.com/tools/superdesk-skills/)
+
 4 free skills that make Claude look at live market data before it answers a crypto question. For people who are new to trading.
 
 No API key and no Superdesk account. You need Claude Code. [Русская версия](README.ru.md)
