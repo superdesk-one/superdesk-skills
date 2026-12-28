@@ -1,6 +1,7 @@
 # Superdesk skills for Claude
 
 [![TradingAIHub](https://tradingaihub.com/badge/superdesk-skills.svg)](https://tradingaihub.com/tools/superdesk-skills/)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 
 4 free skills that make Claude look at live market data before it answers a crypto question. For people who are new to trading.
 
