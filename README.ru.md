@@ -1,5 +1,7 @@
 # Навыки Superdesk для Claude
 
+[![TradingAIHub](https://tradingaihub.com/badge/superdesk-skills.svg)](https://tradingaihub.com/tools/superdesk-skills/)
+
 4 бесплатных навыка. С ними Claude сначала смотрит живые данные рынка, а потом отвечает на вопрос о крипте. Для новичков.
 
 Без API-ключа и без аккаунта Superdesk. Нужен Claude Code. [English](README.md)
