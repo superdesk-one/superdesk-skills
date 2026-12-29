@@ -1,7 +1,7 @@
 {
   "name": "superdesk-skills",
-  "version": "1.0.0",
-  "description": "4 free crypto skills for beginners: check a coin, read the market, size a trade, watch your coins. Live data from superdesk.one, no key.",
+  "version": "1.1.0",
+  "description": "5 free skills for beginners: check a coin, compare a tokenized stock with the real share, read the market, size a trade, watch your coins. Live data from superdesk.one, no key.",
   "author": {
     "name": "Superdesk",
     "url": "https://superdesk.one"

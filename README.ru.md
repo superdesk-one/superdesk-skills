@@ -3,7 +3,7 @@
 [![TradingAIHub](https://tradingaihub.com/badge/superdesk-skills.svg)](https://tradingaihub.com/tools/superdesk-skills/)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 
-4 бесплатных навыка. С ними Claude сначала смотрит живые данные рынка, а потом отвечает на вопрос о крипте. Для новичков.
+5 бесплатных навыков. С ними Claude сначала смотрит живые данные рынка, а потом отвечает на вопрос о крипте и токенизированных акциях. Для новичков.
 
 Без API-ключа и без аккаунта Superdesk. Нужен Claude Code. [English](README.md)
 
@@ -12,6 +12,7 @@
 | `superdesk-coin-check` | «В чате советуют PENDLE на все 300 долларов. Брать?» | Ответ одной строкой с причиной, ближайший разлок, оценка доверия и что изменит мнение |
 | `superdesk-market-check` | «Сейчас хорошее время покупать?» | Состояние рынка сегодня, Bitcoin и Ether относительно тренда |
 | `superdesk-trade-size` | «У меня $1000, сколько HBAR взять?» | Сумма, стоп и убыток в долларах. Считает скрипт |
+| `superdesk-stock-token` | «Токен NVIDIA дешевле самой акции?» | Цена на каждой площадке, разница с акцией, где почти не торгуют и что вы на самом деле покупаете |
 | `superdesk-my-coins` | «Держу ENA, PENDLE и HBAR. Что нового?» | 1 таблица, сверху монета, на которую стоит посмотреть |
 
 ## Установка в Claude Code
@@ -27,7 +28,7 @@ Codex, Cursor и другие агенты: `npx skills add superdesk-one/superd
 
 ## Откуда числа
 
-С открытых страниц [superdesk.one](https://superdesk.one/ru/). В запросе уходит только тикер монеты и название набора. Ваш вопрос, сумма и список монет остаются в чате. Лента всплесков на открытых страницах идёт с задержкой.
+С открытых страниц [superdesk.one](https://superdesk.one/ru/?utm_source=github&utm_medium=readme&utm_campaign=skills). В запросе уходит только тикер или название компании и название набора. Ваш вопрос, сумма и список монет остаются в чате. Лента всплесков на открытых страницах идёт с задержкой.
 
 ## Чего навыки не делают
 
