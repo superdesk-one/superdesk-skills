@@ -7,8 +7,8 @@
     {
       "name": "superdesk-skills",
       "source": "./",
-      "description": "Check a coin, read the market, size a trade, watch your coins."
+      "description": "Check a coin, compare a tokenized stock with the real share, read the market, size a trade, watch your coins."
     }
   ],
-  "description": "Free crypto skills for beginners, on live data from superdesk.one"
+  "description": "Free crypto and tokenized stock skills for beginners, on live data from superdesk.one"
 }
